@@ -1,0 +1,5 @@
+{
+  "name": "AI Scene Generator",
+  "description": "An application to generate creative scene variations from a descriptive prompt and an uploaded image, using AI to place the subject into new, magical backgrounds.",
+  "requestFramePermissions": []
+}
